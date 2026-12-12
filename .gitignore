@@ -1,0 +1,23 @@
+# Dependensi & hasil build
+web/node_modules/
+web/dist/
+server/inverterhub
+*.log
+
+# Rahasia
+.env
+*.env
+!.env.example
+
+# Data lokal
+data/
+backups/
+
+# Python
+__pycache__/
+*.pyc
+
+# Arsip & lain-lain
+*.tar.gz
+*.sql.gz
+**/node_modules/
